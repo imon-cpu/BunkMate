@@ -24,6 +24,6 @@
 </main><footer class="footer"><span>© <span id="year"></span> BunkMate. Made for students.</span><a href="https://github.com/imon-cpu/BunkMate" target="_blank" rel="noopener">GitHub repository ↗</a><span>Simple tools. Better days.</span></footer>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('feedback').addEventListener('submit',function(e){e.preventDefault();const d=Object.fromEntries(new FormData(this));const recipient='';if(!recipient){document.getElementById('status').textContent='Feedback email is not configured yet. Add your support email in this page before publishing.';return;}const subject=encodeURIComponent('BunkMate feedback: '+d.category);const body=encodeURIComponent('Name: '+d.name+'\nEmail: '+(d.email||'Not provided')+'\nCategory: '+d.category+'\n\n'+d.message);location.href='mailto:'+recipient+'?subject='+subject+'&body='+body;});
+document.getElementById('feedback').addEventListener('submit',function(e){e.preventDefault();const d=Object.fromEntries(new FormData(this));const recipient='imonmukherjee59@gmail.com';if(!recipient){document.getElementById('status').textContent='Feedback email is not configured yet. Add your support email in this page before publishing.';return;}const subject=encodeURIComponent('BunkMate feedback: '+d.category);const body=encodeURIComponent('Name: '+d.name+'\nEmail: '+(d.email||'Not provided')+'\nCategory: '+d.category+'\n\n'+d.message);location.href='mailto:'+recipient+'?subject='+subject+'&body='+body;});
 </script>
 </body></html>
